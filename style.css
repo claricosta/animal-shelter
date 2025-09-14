@@ -1,0 +1,422 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Rubik", sans-serif;;
+}
+
+body {
+    line-height: 1.6;
+    color: #333;
+    background-color: #fff;
+    overflow-x: hidden;
+    /* background-color: linear-gradient (); */
+}
+
+/* Cabeçalho e navegação */
+header {
+    background-color: #fff;
+    position: relative;
+    overflow: hidden;
+}
+
+#inicio ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 20px 0;
+    text-transform: uppercase;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+#inicio a {
+    text-decoration: none;
+    color: #333;
+    font-size: 0.9rem;
+    transition: color 0.3s;
+}
+
+#inicio a:hover {
+    color: #d75a5a;
+}
+
+/* Primeira área: Apresentação e Contate-nos */
+
+header section {
+    text-align: center;
+    position: relative;
+}
+
+header section::after {
+    content: "";
+    display: block;
+    background-color: #d75a5a;
+    height: 2px;
+}
+
+.header-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.container-texto {
+    max-width: 500px;
+    text-align: left;
+}
+
+header section h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: #2c3e50;
+    font-weight: 700;
+}
+
+header section p {
+    font-size: 1.2rem;
+    max-width: 600px;
+    margin: 0 auto 30px;
+    color: #7f8c8d;
+}
+
+.container-texto a {
+    display: inline-block;
+    background-color: #f2968f;
+    color: whitesmoke;
+    padding: 12px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: all 0.3s;
+    margin-top: 20px;
+    position: relative;
+    z-index: 3;
+}
+
+.img_circulo {
+    position: relative;
+    max-width: 350px;
+}
+
+.img_circulo img[alt="Cachorrinho preto"] {
+    position: relative;
+    z-index: 2;
+    max-width: 300px;
+    margin-top: 40px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    transform: scaleX(-1);
+}
+
+.img_circulo img[alt="Círculo rosa atrás do cachorrinho"] {
+    position: absolute;
+    z-index: 1;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 350px;
+    object-fit: cover;
+}
+
+/* Segunda área: vantagens de ter um pet (main) */
+main {
+    padding: 20px 0;
+    position: relative;
+    z-index: 1;
+}
+
+main::before {
+    background-image: url(images/background.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    content: "";
+    opacity: 0.1;
+    filter: blur(1px) brightness(0.3) contrast(0.9);
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+}
+
+.about-us {
+    max-width: 850px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+.content-about img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: transparent;
+}
+
+.about-us img {
+    align-items: center;
+    filter: drop-shadow(7px 5px 7px #939292);
+    padding-bottom: 10px;
+}
+
+.about-us h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #283B40;
+}
+
+.about-us > p > span {
+    font-weight: bold;
+    color: #d9534f;
+    display: block;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+main .topic {
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.topic {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    margin-bottom: 30px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.topic img {
+    width: 200px;
+    height: auto;
+    border-radius: 5px;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.topic-content {
+    flex: 1;
+}
+
+.topic h3 {
+    color: #0056b3;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.topic p {
+    color: #485152;
+    margin: 0;
+}
+
+.line-full {
+    width: 100vw;
+    height: 2px;
+    background-color: #d75a5a;
+}
+
+.adopt, .store {
+    position: relative;
+    overflow: hidden;
+    max-width: 850px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+.content-adopt, .img-animals {
+    position: relative;
+    z-index: 2;
+}
+
+.bg-circle {
+    position: absolute;
+    border-radius: 50%;
+    z-index: 1;
+    opacity: 0.6;
+}
+
+.circle-1 {
+    width: 250px;
+    height: 250px;
+    background-color: #f3dacc;
+    top: 20%;
+    right: 2px;
+}
+
+.circle-2 {
+    width: 350px;
+    height: 350px;
+    background-color: #c1e9e6;
+    top: 45%;
+}
+
+.circle-3 {
+    width: 200px;
+    height: 200px;
+    background-color: #c8f7c7;
+    top: 5%;
+    right: 20%;
+}
+
+.circle-4 {
+    width: 300px;
+    height: 300px;
+    background-color: #f2f688;
+    top: 70%;
+    right: 20%;
+}
+
+.content-adopt h2 {
+    margin-top: 40px;
+    margin-bottom: 20px;
+    text-align: center;
+    color: #283B40;
+}
+
+.content-adopt img, .store img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: transparent;
+    align-items: center;
+    filter: drop-shadow(7px 5px 7px #939292);
+    padding-bottom: 10px;
+}
+
+.img-animals, .products {
+    margin-top: 50px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+    padding: 20px;    
+}
+
+.img-animals > div {
+    width: 200px;
+    justify-self: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    overflow: hidden;
+    text-align: center;
+}
+
+.img-animals img {
+    width: 100%;
+    display: block;
+}
+
+.img-animals h4 {
+    margin: 15px 0 5px 0;
+    padding: 0 10px;
+}
+
+.img-animals p {
+    margin: 0 0 15px 0;
+    padding: 0 10px;
+    font-size: 14px;
+    color: #555;    
+}
+
+.img-animals .contact {
+    text-decoration: none;
+    margin-bottom: 15px;
+    color: #283B40;
+    font-weight: bold;
+    line-height: 1.2;
+    display: inline-block;
+}
+
+.store h2 {
+    margin-top: 40px;
+    margin-bottom: 20px;
+    text-align: center;
+    color: #283B40;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    justify-content: center;
+    gap: 20px;
+    padding: 20px 0;
+}
+
+.product-card {
+    display: flex;
+    flex-direction: column;
+    padding: 15px;
+    text-align: center;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    background-color: #fff;
+    transition: transform 0.2s;
+}
+
+.product-info {
+  display: flex; /* Transforma esta seção em um flex container */
+  justify-content: space-between; /* Distribui o espaço para empurrar os itens para as extremidades */
+  align-items: center; /* Alinha os itens verticalmente ao centro */
+  /* Pode precisar de um pouco de padding aqui se desejar mais espaço entre o texto e as bordas do card */
+}
+
+.product-card:hover {
+    transform: scale(1.05); /* aumenta o tamamnho do card */
+}
+
+.product-card img {
+    max-width: 100%; /* Para a imagem não ultrapassar a largura do card */
+    height: auto;
+    margin-bottom: 10px;
+}
+
+.product-card .product-text {
+    color: #2c3e50;
+    font-weight: 400;
+}
+
+
+.help-us {
+    font-weight: bold;
+    color: #d9534f;
+    display: block;
+    text-align: center;
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+footer {
+    background-color: #BF5E57;
+    padding: 20px;
+    border-top: 4px solid #0056b3;
+}
+
+footer p {
+    text-align: center;
+    color: #f5f5f5;
+}
+
+
+
+
+
+
+
+
+
+
+
